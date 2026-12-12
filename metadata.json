@@ -1,0 +1,6 @@
+{
+  "name": "Beresin — Everyday Problem Solver with AI",
+  "description": "Aplikasi asisten masalah harian berbasis Gemini multimodal untuk mencatat struk pengeluaran & patungan, merencanakan resep dari isi kulkas, dan menyusun prioritas tugas rumah tangga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
